@@ -26,36 +26,42 @@ Built as a practice project to understand frontend-backend integration.
 
 1. Clone the repository
 ```bash
-git clone https://github.com/neha-koyalkar/cyber-threat-dashboard.git
+git clone https://github.com/nehakoyalkar18/cyber-threat-dashboard.git
+```
 
 2. Navigate to the project folder
 ```bash
 cd cyber-threat-dashboard
+```
 
-3. Install dependencies(frontend + backend)
+3. Install dependencies (frontend + backend)
 ```bash
 npm install
+```
 
 4. Start the backend server
 ```bash
 node server.js
+```
 
 5. Start the frontend
 ```bash
 npm start
-
+```
 ---
 
 ## 📌 Usage
 
 - Open browser and go to: http://localhost:3000
 - View dashboard and interact with features
+
 ---
 
 ## 📂 Project Structure
-
+```bash
 cyber_dashboard/
 │── src/
 │── backend/
 │── server.js
 │── package.json
+```
